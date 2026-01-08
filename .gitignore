@@ -1,0 +1,69 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Build outputs
+**/bin/
+**/obj/
+
+# NuGet
+*.nupkg
+packages/
+.project.lock.json
+
+# EF Core local DB
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Runtime
+*.runtimeconfig.json
+
+# Visual Studio Code
+.vscode/
+
+# user secrets
+secrets.json
+
+# JetBrains Rider
+.idea/
+
+# temporary files
+*.tmp
+*.temp
+
+# node modules (if any frontend tooling)
+node_modules/
+
+# Publish output
+publish/
+
+# VS publish
+*.publishsettings
+
+# Others
+.vscode/
+npm-debug.log*
+.env
+
+# exclude the built CinemaWeb.exe and other apphost files
+CinemaWeb/bin/
+CinemaWeb/obj/
+
+# Cinema DB
+cinema.db
